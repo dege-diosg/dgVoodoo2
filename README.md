@@ -30,5 +30,4 @@ components that have no native ARM64 versions.</li>
 See the documentation in dgVoodoo API 2.86.3 (or newer) package.
 </ul>
 
-<hr>
 
